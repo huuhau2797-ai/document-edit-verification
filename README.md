@@ -1,12 +1,17 @@
 # Document Edit Verification
 
-Editing long documents without silently drifting the parts you did not touch.
+# You edited one section. The rest of the document moved.
+
+**Edit long documents without silently drifting the parts you never touched.**
+
+Long documents rot quietly. A number changes in chapter two and stays stale in chapter nine. A section gets rewritten and its summary now lies. Agents edit the part you pointed at and never sweep the parts that depended on it.
+
+Every principle here was written after a real task went wrong in a
+working personal AI system, and kept only if it changed later
+decisions. Battle-tested, not brainstormed. Nothing theoretical,
+nothing decorative.
 
 [Đọc bản tiếng Việt](README.vi.md)
-
-## Why this exists
-
-This comes from a working personal AI system, not from theory: each principle here was written after a real task went wrong, then kept only if it changed later decisions. The Vietnamese original is kept alongside so nothing is lost in translation.
 
 ## What's inside
 
@@ -17,16 +22,15 @@ Full content: [docs/principles.md](docs/principles.md).
 
 ## How to use it
 
-Read the sheet before the task, not after. Pick the principles that match your task, apply their checkpoints while working, and note which ones actually changed a decision — those are the ones worth keeping in your own system.
+Load the sheet before the task, not after. Apply its checkpoints
+while working. Keep the principles that actually changed a decision —
+those are the ones worth building your own system on.
 
-## Status
-
-First public edition, content filled and translated from the Vietnamese original. Topics: documents, editing, verification.
+Every edit has a blast radius. Check it.
 
 ## License
 
 MIT. See [LICENSE](LICENSE).
 
-## Acknowledgment
-
-These principles were distilled from published research and open-source projects, then rewritten and tested in a working personal AI system.
+*Battle-tested in a working personal AI system, where every
+principle was written after a real task went wrong.*
